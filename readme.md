@@ -193,7 +193,7 @@ More details in [Chapter 6](#chapter6)
 * Using `typeof` **includes all properties in the prototype chain** including functions
 * To avoid inherited properties, use `hasOwnProperty(type);` which returns _true_ if that property exists only in that object itself (not the chain)
 ```javascript
-today.hasOwnProperty('number')  //will return true
+today.hasOwnProperty('day')  //will return true
 today.hasOwnProperty('constructor')   //will return false
 ```
 
